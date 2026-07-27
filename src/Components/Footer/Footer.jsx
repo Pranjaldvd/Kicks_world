@@ -10,7 +10,7 @@ function Footer() {
     <div className="footer mt-10 ">
         <div className="flex justify-center">
            <a href="https://github.com/Pranjaldvd" target="blank"><img src={github} alt="" className="h-8 mx-5 hover:cursor-pointer"/></a> 
-            <a href="linkedin.com/in/pranjaldvd/" target="blank"><img src={Linkedin} alt="" className="h-10 mx-5 hover:cursor-pointer"/></a>
+            <a href="https://www.linkedin.com/in/pranjaldvd/" target="blank"><img src={Linkedin} alt="" className="h-10 mx-5 hover:cursor-pointer"/></a>
            <a href="" target="blank"> <img src={insta} alt="" className="h-8 mx-5 hover:cursor-pointer"/></a>
         </div>
         <p className="text-center my-2">© 2024 Your Company, Inc. All rights reserved.</p>
